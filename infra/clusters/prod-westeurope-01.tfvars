@@ -1,0 +1,27 @@
+subscription_id        = "00000000-0000-0000-0000-000000000000"
+tenant_id              = "11111111-1111-1111-1111-111111111111"
+tfstate_rg_name        = "tfstate-rg"
+tfstate_sa_name        = "tfstateprodsa"
+tfstate_container_name = "tfstate"
+cluster_name           = "prod-westeurope-01"
+location               = "westeurope"
+resource_group_name    = "rg-aro-prod-weu-01"
+create_network         = true
+vnet_name              = "vnet-aro-prod-weu-01"
+vnet_cidr              = "10.20.0.0/20"
+master_subnet_cidr     = "10.20.0.0/23"
+worker_subnet_cidr     = "10.20.2.0/23"
+domain_prefix          = "prod-weu-01"
+openshift_version      = "4.17.9"
+api_server_visibility  = "Private"
+ingress_visibility     = "Private"
+master_vm_size         = "Standard_D8s_v5"
+worker_vm_size         = "Standard_D8s_v5"
+worker_count           = 6
+sp_client_id           = "22222222-2222-2222-2222-222222222222"
+sp_client_secret       = "****"
+pull_secret            = "****"
+tags = {
+  env  = "prod"
+  team = "platform"
+}
